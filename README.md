@@ -16,6 +16,13 @@ To reopen settings, tap each of the four corners of the image viewer frame once,
 - Configuration is encrypted with an Android Keystore key and stored outside Android backup. It survives in-place updates, but not clearing app data or uninstalling. View state and cached image are private app data.
 - Prefer HTTPS. HTTP sends credentials without transport encryption. Redirects are followed only within the same scheme, host and effective port, up to five redirects.
 
+### Hosting the image
+
+Step-by-step guides to serve the image with nginx (no authentication, HTTP Basic or Bearer token):
+
+- [Synology (Container Manager)](SYNOLOGY.md)
+- [Proxmox (LXC container)](PROXMOX.md)
+
 ### Image behavior
 
 The cached image is displayed immediately when it belongs to the configured URL. Each launch checks the remote image using the saved URL and authentication, compares SHA-256 and offers Reload/Later if it changed. Saving settings triggers an immediate refresh. Failed downloads do not overwrite the old file. Requests have timeouts and downloads are limited to 30 MiB. Supply an Android-supported raster image, such as JPEG or PNG, not HTML or PDF. There is no periodic background service.
@@ -45,6 +52,13 @@ Para abrir los ajustes toca una vez cada una de las cuatro esquinas del recuadro
 - Recordar zoom, desplazamiento y rotación está activado por defecto. Al desactivarlo se borra la vista guardada y las siguientes aperturas empiezan con la vista predeterminada. Los gestos siguen disponibles.
 - La configuración se cifra con una clave de Android Keystore y se excluye de las copias de seguridad de Android. Se conserva al actualizar, pero no al borrar datos o desinstalar. La vista y la imagen local son datos privados de la app.
 - Usa HTTPS preferentemente. HTTP transmite credenciales sin cifrado de transporte. Solo se siguen redirecciones con el mismo protocolo, servidor y puerto efectivo, hasta cinco saltos.
+
+### Alojar la imagen
+
+Guías paso a paso para servir la imagen con nginx (sin autenticación, HTTP Basic o token Bearer):
+
+- [Synology (Container Manager)](SYNOLOGY.es.md)
+- [Proxmox (contenedor LXC)](PROXMOX.es.md)
 
 ### Comportamiento de la imagen
 
